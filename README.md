@@ -544,8 +544,22 @@ python scripts/verify_env.py
 
 ---
 
-## 📄 License
+## Author
 
-For demonstration and educational purposes.
+**Rahul QA/SDET**
 
-*Built for enterprise mobile test automation.*
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/rahulkornepati)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-kornepati-68b012167/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:rahulkornepati@gmail.com)
+
+---
+
+<div align="center">
+
+**Built with ❤️ using Python, Appium, and PyTest**
+
+*If you find this framework useful, please ⭐ star the repository!*
+
+[![Back to Top](https://img.shields.io/badge/⬆_Back_to_Top-8A2BE2)](#-appium-python-mobile-framework)
+
+</div>
