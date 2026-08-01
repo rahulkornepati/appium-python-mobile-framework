@@ -1,0 +1,13 @@
+======================================================================
+ENVIRONMENT REPORT
+======================================================================
+  ANDROID_SDK_ROOT / ANDROID_HOME  [OK]  C:\Users\rahul\AppData\Local\Android\Sdk
+  Platform Tools                    [OK]  C:\Users\rahul\AppData\Local\Android\Sdk\platform-tools
+  ADB                               [OK]  C:\Users\rahul\AppData\Local\Android\Sdk\platform-tools\adb.exe
+  Build Tools                       [OK]  C:\Users\rahul\AppData\Local\Android\Sdk\build-tools\33.0.0
+  JAVA_HOME                         [OK]  D:\Rahul\Projects\Appium_Framework\tools\java\jdk-17.0.19+10
+  Node.js                           [OK]  C:\Program Files\nodejs\node.EXE
+  npm                               [OK]  C:\Program Files\nodejs\npm.CMD
+  Appium                            [OK]  C:\Program Files\nodejs\npx.CMD appium
+  UiAutomator2 Driver               [X]
+======================================================================

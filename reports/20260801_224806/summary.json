@@ -1,0 +1,1888 @@
+{
+  "run_id": "20260801_224806",
+  "started_at": "2026-08-01T22:48:06+05:30",
+  "finished_at": "2026-08-01T23:36:26+05:30",
+  "total_duration_seconds": 2900.243,
+  "total_tests": 206,
+  "counts": {
+    "passed": 195,
+    "failed": 0,
+    "skipped": 11
+  },
+  "environment": {
+    "execution_timestamp": "2026-08-01T22:48:06+05:30",
+    "os": "Windows-10-10.0.26200-SP0",
+    "python_version": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+    "run_id": "20260801_224806",
+    "browser": "android",
+    "platform": "Android",
+    "automation": "UiAutomator2",
+    "env": "qa",
+    "device_udid": "FQG6TGC6Z54P8PHE",
+    "pytest_exit_status": "0"
+  },
+  "artifacts": {
+    "report_html": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\report.html",
+    "execution_log": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\execution.log",
+    "screenshots": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\screenshots",
+    "environment_properties": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\environment.properties",
+    "failed_tests": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\failed_tests.txt",
+    "junit_xml": "D:\\Rahul\\Projects\\Appium_Framework\\MobileAutomationFramework\\reports\\20260801_224806\\junit.xml"
+  },
+  "tests": [
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_add_single_product_to_cart_and_verify",
+      "outcome": "passed",
+      "duration_seconds": 7.917,
+      "start_time": "2026-08-01T22:48:28+05:30",
+      "end_time": "2026-08-01T22:48:36+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_cart_with_multiple_products",
+      "outcome": "passed",
+      "duration_seconds": 31.146,
+      "start_time": "2026-08-01T22:49:06+05:30",
+      "end_time": "2026-08-01T22:49:38+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_page_displayed",
+      "outcome": "passed",
+      "duration_seconds": 2.978,
+      "start_time": "2026-08-01T22:51:03+05:30",
+      "end_time": "2026-08-01T22:51:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_with_valid_information",
+      "outcome": "passed",
+      "duration_seconds": 9.253,
+      "start_time": "2026-08-01T22:51:34+05:30",
+      "end_time": "2026-08-01T22:51:43+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestCompleteOrder::test_complete_order_flow",
+      "outcome": "passed",
+      "duration_seconds": 17.309,
+      "start_time": "2026-08-01T22:52:07+05:30",
+      "end_time": "2026-08-01T22:52:25+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestCompleteOrder::test_complete_order_with_multiple_products",
+      "outcome": "passed",
+      "duration_seconds": 71.458,
+      "start_time": "2026-08-01T22:52:50+05:30",
+      "end_time": "2026-08-01T22:54:01+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_error_handling.py::TestErrorHandling::test_error_message_displayed_on_invalid_login",
+      "outcome": "passed",
+      "duration_seconds": 5.375,
+      "start_time": "2026-08-01T22:54:45+05:30",
+      "end_time": "2026-08-01T22:54:51+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_error_handling.py::TestErrorHandling::test_error_message_close_btn_dismisses_error",
+      "outcome": "passed",
+      "duration_seconds": 5.191,
+      "start_time": "2026-08-01T22:55:02+05:30",
+      "end_time": "2026-08-01T22:55:08+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_valid_credentials",
+      "outcome": "passed",
+      "duration_seconds": 5.018,
+      "start_time": "2026-08-01T22:55:20+05:30",
+      "end_time": "2026-08-01T22:55:25+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_page_elements_displayed",
+      "outcome": "passed",
+      "duration_seconds": 0.448,
+      "start_time": "2026-08-01T22:55:45+05:30",
+      "end_time": "2026-08-01T22:55:45+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_logout.py::TestLogout::test_logout_successfully",
+      "outcome": "passed",
+      "duration_seconds": 5.555,
+      "start_time": "2026-08-01T22:56:02+05:30",
+      "end_time": "2026-08-01T22:56:07+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_back_navigation_from_cart_to_products",
+      "outcome": "passed",
+      "duration_seconds": 3.687,
+      "start_time": "2026-08-01T22:56:23+05:30",
+      "end_time": "2026-08-01T22:56:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_navigation_all_items_from_menu",
+      "outcome": "passed",
+      "duration_seconds": 6.026,
+      "start_time": "2026-08-01T22:56:51+05:30",
+      "end_time": "2026-08-01T22:56:57+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_products_page_displayed",
+      "outcome": "passed",
+      "duration_seconds": 7.67,
+      "start_time": "2026-08-01T22:57:21+05:30",
+      "end_time": "2026-08-01T22:57:29+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_add_single_product_to_cart",
+      "outcome": "passed",
+      "duration_seconds": 4.404,
+      "start_time": "2026-08-01T22:57:54+05:30",
+      "end_time": "2026-08-01T22:57:58+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_remove_single_product_from_cart",
+      "outcome": "passed",
+      "duration_seconds": 7.33,
+      "start_time": "2026-08-01T22:58:22+05:30",
+      "end_time": "2026-08-01T22:58:29+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_search.py::TestSearch::test_search_by_exact_product_name",
+      "outcome": "skipped",
+      "duration_seconds": 10.313,
+      "start_time": "2026-08-01T22:58:55+05:30",
+      "end_time": "2026-08-01T22:59:05+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_search.py::TestSearch::test_search_then_clear",
+      "outcome": "skipped",
+      "duration_seconds": 10.173,
+      "start_time": "2026-08-01T22:59:29+05:30",
+      "end_time": "2026-08-01T22:59:39+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_session.py::TestSession::test_app_launch_and_display",
+      "outcome": "passed",
+      "duration_seconds": 1.106,
+      "start_time": "2026-08-01T23:00:03+05:30",
+      "end_time": "2026-08-01T23:00:04+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_session.py::TestSession::test_session_after_app_relaunch",
+      "outcome": "passed",
+      "duration_seconds": 7.561,
+      "start_time": "2026-08-01T23:00:28+05:30",
+      "end_time": "2026-08-01T23:00:35+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_cart_persistence",
+      "outcome": "passed",
+      "duration_seconds": 16.649,
+      "start_time": "2026-08-01T23:00:51+05:30",
+      "end_time": "2026-08-01T23:01:07+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_form_clears_after_cancel",
+      "outcome": "passed",
+      "duration_seconds": 27.768,
+      "start_time": "2026-08-01T23:02:36+05:30",
+      "end_time": "2026-08-01T23:03:04+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestCompleteOrder::test_order_overview_total_price_displayed",
+      "outcome": "passed",
+      "duration_seconds": 13.913,
+      "start_time": "2026-08-01T23:03:50+05:30",
+      "end_time": "2026-08-01T23:04:04+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestCompleteOrder::test_return_to_products_after_order",
+      "outcome": "passed",
+      "duration_seconds": 20.324,
+      "start_time": "2026-08-01T23:04:27+05:30",
+      "end_time": "2026-08-01T23:04:48+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_invalid_credentials",
+      "outcome": "passed",
+      "duration_seconds": 5.255,
+      "start_time": "2026-08-01T23:05:08+05:30",
+      "end_time": "2026-08-01T23:05:13+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_empty_username",
+      "outcome": "passed",
+      "duration_seconds": 5.223,
+      "start_time": "2026-08-01T23:05:25+05:30",
+      "end_time": "2026-08-01T23:05:30+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_empty_password",
+      "outcome": "passed",
+      "duration_seconds": 5.24,
+      "start_time": "2026-08-01T23:05:42+05:30",
+      "end_time": "2026-08-01T23:05:47+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_empty_fields",
+      "outcome": "passed",
+      "duration_seconds": 5.567,
+      "start_time": "2026-08-01T23:05:59+05:30",
+      "end_time": "2026-08-01T23:06:05+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_locked_out_user",
+      "outcome": "passed",
+      "duration_seconds": 5.364,
+      "start_time": "2026-08-01T23:06:16+05:30",
+      "end_time": "2026-08-01T23:06:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_login.py::TestLogin::test_login_with_problem_user",
+      "outcome": "passed",
+      "duration_seconds": 5.376,
+      "start_time": "2026-08-01T23:06:33+05:30",
+      "end_time": "2026-08-01T23:06:39+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_all_products_displayed",
+      "outcome": "passed",
+      "duration_seconds": 19.818,
+      "start_time": "2026-08-01T23:07:03+05:30",
+      "end_time": "2026-08-01T23:07:23+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_search_product_found",
+      "outcome": "skipped",
+      "duration_seconds": 10.131,
+      "start_time": "2026-08-01T23:07:47+05:30",
+      "end_time": "2026-08-01T23:07:57+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_clear_search",
+      "outcome": "skipped",
+      "duration_seconds": 10.238,
+      "start_time": "2026-08-01T23:08:24+05:30",
+      "end_time": "2026-08-01T23:08:34+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_add_multiple_products_to_cart",
+      "outcome": "passed",
+      "duration_seconds": 7.71,
+      "start_time": "2026-08-01T23:08:58+05:30",
+      "end_time": "2026-08-01T23:09:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_initial_state_is_not_checked",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_mark_installed",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_mark_failed",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_per_device_independence",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_version_info_caching",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_version_info_isolated_per_device",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_reset_clears_all_state",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_reset_device_clears_single_device",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_thread_safety",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAppInstallationCache::test_singleton_behavior",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info0-installed_info0-False-skip]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info1-installed_info1-False-install]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info2-installed_info2-False-skip]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info3-installed_info3-True-downgrade]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info4-installed_info4-False-install]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_comparison[apk_info5-installed_info5-False-install]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_large_version_codes",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_version_code_parsing_invalid",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKVersionComparator::test_empty_installed_info",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_skips_when_cached",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_raises_when_device_offline",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_skips_when_version_matches",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_installs_when_newer_apk",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_installs_when_not_installed",
+      "outcome": "passed",
+      "duration_seconds": 0.006,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:16+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_ensure_installed_raises_on_failure",
+      "outcome": "passed",
+      "duration_seconds": 3.006,
+      "start_time": "2026-08-01T23:09:16+05:30",
+      "end_time": "2026-08-01T23:09:19+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_apk_installer.py::TestAPKInstallationManager::test_force_recheck_resets_cache",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:09:19+05:30",
+      "end_time": "2026-08-01T23:09:19+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_add_and_remove_product_from_cart",
+      "outcome": "passed",
+      "duration_seconds": 18.545,
+      "start_time": "2026-08-01T23:09:33+05:30",
+      "end_time": "2026-08-01T23:09:51+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_remove_one_product_from_multiple_in_cart",
+      "outcome": "passed",
+      "duration_seconds": 58.508,
+      "start_time": "2026-08-01T23:11:08+05:30",
+      "end_time": "2026-08-01T23:12:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_continue_shopping_from_cart",
+      "outcome": "passed",
+      "duration_seconds": 8.702,
+      "start_time": "2026-08-01T23:12:40+05:30",
+      "end_time": "2026-08-01T23:12:49+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_cart.py::TestCart::test_remove_all_items_from_cart",
+      "outcome": "passed",
+      "duration_seconds": 87.011,
+      "start_time": "2026-08-01T23:13:14+05:30",
+      "end_time": "2026-08-01T23:14:41+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_with_empty_first_name",
+      "outcome": "passed",
+      "duration_seconds": 8.088,
+      "start_time": "2026-08-01T23:15:46+05:30",
+      "end_time": "2026-08-01T23:15:54+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_with_empty_last_name",
+      "outcome": "passed",
+      "duration_seconds": 7.157,
+      "start_time": "2026-08-01T23:16:32+05:30",
+      "end_time": "2026-08-01T23:16:39+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_with_empty_zip_code",
+      "outcome": "passed",
+      "duration_seconds": 23.582,
+      "start_time": "2026-08-01T23:18:37+05:30",
+      "end_time": "2026-08-01T23:19:01+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_cancel_button",
+      "outcome": "passed",
+      "duration_seconds": 4.398,
+      "start_time": "2026-08-01T23:19:41+05:30",
+      "end_time": "2026-08-01T23:19:45+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_checkout.py::TestCheckout::test_checkout_with_different_valid_data",
+      "outcome": "passed",
+      "duration_seconds": 9.463,
+      "start_time": "2026-08-01T23:20:29+05:30",
+      "end_time": "2026-08-01T23:20:38+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestCompleteOrder::test_order_with_empty_cart",
+      "outcome": "passed",
+      "duration_seconds": 14.693,
+      "start_time": "2026-08-01T23:21:03+05:30",
+      "end_time": "2026-08-01T23:21:18+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestDeviceRotation::test_device_rotation_on_products_page",
+      "outcome": "skipped",
+      "duration_seconds": 2.155,
+      "start_time": "2026-08-01T23:21:51+05:30",
+      "end_time": "2026-08-01T23:21:53+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestDeviceRotation::test_device_rotation_during_checkout",
+      "outcome": "skipped",
+      "duration_seconds": 8.928,
+      "start_time": "2026-08-01T23:22:18+05:30",
+      "end_time": "2026-08-01T23:22:27+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestNetworkInterruption::test_product_page_loads_after_network_recovery",
+      "outcome": "passed",
+      "duration_seconds": 9.654,
+      "start_time": "2026-08-01T23:22:57+05:30",
+      "end_time": "2026-08-01T23:23:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_complete_order.py::TestNetworkInterruption::test_checkout_completes_after_network_restore",
+      "outcome": "passed",
+      "duration_seconds": 19.276,
+      "start_time": "2026-08-01T23:23:36+05:30",
+      "end_time": "2026-08-01T23:23:55+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_new_device_has_no_profile",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_save_and_load_profile",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_profile_persists_to_disk",
+      "outcome": "passed",
+      "duration_seconds": 0.011,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_invalidate_removes_profile",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_invalidate_all_removes_all_profiles",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_emulator_udid_sanitization",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_list_cached_devices",
+      "outcome": "passed",
+      "duration_seconds": 0.05,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_load_all_profiles",
+      "outcome": "passed",
+      "duration_seconds": 0.042,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestCapabilityCache::test_thread_safety",
+      "outcome": "passed",
+      "duration_seconds": 0.235,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_discover_devices_returns_online_only",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_discover_devices_empty",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_is_device_connected",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_get_first_available_device",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_get_first_available_device_none",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_collect_device_properties",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceDiscoveryService::test_generate_capability_profile",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_capabilities_auto_detects_device",
+      "outcome": "passed",
+      "duration_seconds": 0.011,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_capabilities_raises_when_no_device",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_capabilities_uses_cache",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_capabilities_force_refresh",
+      "outcome": "passed",
+      "duration_seconds": 0.01,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_capabilities_for_all_devices",
+      "outcome": "passed",
+      "duration_seconds": 0.02,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_invalidate_cache_single_device",
+      "outcome": "passed",
+      "duration_seconds": 0.008,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_invalidate_cache_all_devices",
+      "outcome": "passed",
+      "duration_seconds": 0.007,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_list_cached_devices",
+      "outcome": "passed",
+      "duration_seconds": 0.05,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_cached_profile_path",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestDeviceCapabilityManager::test_get_cached_profile_path_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestADBUtilityErrors::test_adb_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestADBUtilityErrors::test_adb_timeout",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestADBUtilityErrors::test_resolve_adb_path_from_sdk",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestADBUtilityErrors::test_get_connected_devices_parses_output",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_device_capability_manager.py::TestADBUtilityErrors::test_parse_aapt_output",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:24:06+05:30",
+      "end_time": "2026-08-01T23:24:06+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_error_handling.py::TestErrorHandling::test_error_message_disappears_after_retry",
+      "outcome": "passed",
+      "duration_seconds": 11.334,
+      "start_time": "2026-08-01T23:24:16+05:30",
+      "end_time": "2026-08-01T23:24:28+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_error_handling.py::TestErrorHandling::test_locked_out_user_gets_proper_error",
+      "outcome": "passed",
+      "duration_seconds": 5.34,
+      "start_time": "2026-08-01T23:24:49+05:30",
+      "end_time": "2026-08-01T23:24:54+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_error_handling.py::TestErrorHandling::test_performance_glitch_user_login",
+      "outcome": "skipped",
+      "duration_seconds": 15.001,
+      "start_time": "2026-08-01T23:25:06+05:30",
+      "end_time": "2026-08-01T23:25:21+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_logout.py::TestLogout::test_logout_and_relogin",
+      "outcome": "passed",
+      "duration_seconds": 10.992,
+      "start_time": "2026-08-01T23:25:37+05:30",
+      "end_time": "2026-08-01T23:25:48+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_logout.py::TestLogout::test_logout_from_different_screens",
+      "outcome": "passed",
+      "duration_seconds": 5.556,
+      "start_time": "2026-08-01T23:26:12+05:30",
+      "end_time": "2026-08-01T23:26:18+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_logout.py::TestLogout::test_logout_clears_cart",
+      "outcome": "passed",
+      "duration_seconds": 14.858,
+      "start_time": "2026-08-01T23:26:34+05:30",
+      "end_time": "2026-08-01T23:26:49+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_back_navigation_from_checkout_to_cart",
+      "outcome": "passed",
+      "duration_seconds": 8.718,
+      "start_time": "2026-08-01T23:27:13+05:30",
+      "end_time": "2026-08-01T23:27:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_back_navigation_from_checkout_overview",
+      "outcome": "passed",
+      "duration_seconds": 20.281,
+      "start_time": "2026-08-01T23:28:42+05:30",
+      "end_time": "2026-08-01T23:29:03+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_reset_app_state_via_menu",
+      "outcome": "passed",
+      "duration_seconds": 48.667,
+      "start_time": "2026-08-01T23:29:51+05:30",
+      "end_time": "2026-08-01T23:30:40+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_navigation.py::TestNavigation::test_navigate_cart_from_multiple_screens",
+      "outcome": "passed",
+      "duration_seconds": 5.165,
+      "start_time": "2026-08-01T23:30:56+05:30",
+      "end_time": "2026-08-01T23:31:01+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_product_names_and_prices_visible",
+      "outcome": "passed",
+      "duration_seconds": 19.633,
+      "start_time": "2026-08-01T23:32:07+05:30",
+      "end_time": "2026-08-01T23:32:27+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_products.py::TestProducts::test_search_product_not_found",
+      "outcome": "skipped",
+      "duration_seconds": 10.392,
+      "start_time": "2026-08-01T23:33:02+05:30",
+      "end_time": "2026-08-01T23:33:12+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_search.py::TestSearch::test_search_by_partial_name",
+      "outcome": "skipped",
+      "duration_seconds": 10.498,
+      "start_time": "2026-08-01T23:33:39+05:30",
+      "end_time": "2026-08-01T23:33:50+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_search.py::TestSearch::test_search_ignores_case",
+      "outcome": "skipped",
+      "duration_seconds": 10.384,
+      "start_time": "2026-08-01T23:34:14+05:30",
+      "end_time": "2026-08-01T23:34:25+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_search.py::TestSearch::test_search_empty_query",
+      "outcome": "skipped",
+      "duration_seconds": 10.257,
+      "start_time": "2026-08-01T23:34:49+05:30",
+      "end_time": "2026-08-01T23:35:00+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_session.py::TestSession::test_app_state_persistence_after_menu_navigation",
+      "outcome": "passed",
+      "duration_seconds": 8.458,
+      "start_time": "2026-08-01T23:35:24+05:30",
+      "end_time": "2026-08-01T23:35:33+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/test_session.py::TestSession::test_session_with_multiple_activites",
+      "outcome": "passed",
+      "duration_seconds": 13.58,
+      "start_time": "2026-08-01T23:35:57+05:30",
+      "end_time": "2026-08-01T23:36:11+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_reads_andorid_sdk_root",
+      "outcome": "passed",
+      "duration_seconds": 0.008,
+      "start_time": "2026-08-01T23:36:21+05:30",
+      "end_time": "2026-08-01T23:36:21+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_falls_back_to_andorid_home",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:21+05:30",
+      "end_time": "2026-08-01T23:36:21+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_prioritises_andorid_sdk_root",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:21+05:30",
+      "end_time": "2026-08-01T23:36:21+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_strips_embedded_quotes",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_raises_on_missing[]",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_raises_on_missing[  ]",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAndroidSdk::test_raises_on_nonexistent",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetPlatformToolsAndAdb::test_platform_tools_resolved",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetPlatformToolsAndAdb::test_platform_tools_raises_on_missing",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetPlatformToolsAndAdb::test_adb_path_found",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetPlatformToolsAndAdb::test_adb_falls_back_to_path",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetPlatformToolsAndAdb::test_adb_raises_when_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetBuildTools::test_build_tools_latest_version",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetBuildTools::test_build_tools_raises_on_missing",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetBuildTools::test_aapt_found",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetJavaHome::test_java_home_read",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetJavaHome::test_strips_embedded_quotes",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetJavaHome::test_raises_on_missing",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetJavaHome::test_raises_on_nonexistent",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetNodePaths::test_node_found",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetNodePaths::test_node_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetNodePaths::test_npm_found",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetNodePaths::test_npm_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAppiumPath::test_found_via_npx",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAppiumPath::test_found_via_appium_direct",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestGetAppiumPath::test_not_found",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestValidateAll::test_raises_on_failure",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestValidateAll::test_returns_results_on_no_raise",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestValidateAll::test_all_pass_when_configured",
+      "outcome": "passed",
+      "duration_seconds": 0.007,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_environment_manager.py::TestReport::test_returns_string",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[Could not proxy command to the remote server. Original error: socket hang up]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[The instrumentation process cannot be initialized. Make sure the application under test does not crash]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[The instrumentation process is not running (probably crashed)]",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[Could not proxy command to the remote server. Original error: connection refused]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[session not created]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[The session with id abc-123 is not valid (invalid session id)]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[Could not proxy command to the remote server. Original error: no such session]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_session_loss_messages[A new session could not be created]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_invalid_session_id_class",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_non_session_loss[exc0]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_non_session_loss[exc1]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_non_session_loss[exc2]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_non_session_loss[exc3]",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionLossError::test_none_type_returns_false",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionAlive::test_none_driver",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionAlive::test_healthy_driver",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionAlive::test_dead_driver",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestIsSessionAlive::test_falls_back_to_window_size",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:22+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestCleanupStaleSessions::test_force_stops_both_uiautomator2_packages",
+      "outcome": "passed",
+      "duration_seconds": 1.002,
+      "start_time": "2026-08-01T23:36:22+05:30",
+      "end_time": "2026-08-01T23:36:23+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestCleanupStaleSessions::test_cleanup_never_raises",
+      "outcome": "passed",
+      "duration_seconds": 1.002,
+      "start_time": "2026-08-01T23:36:23+05:30",
+      "end_time": "2026-08-01T23:36:24+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestRecoverSession::test_quits_old_and_creates_new",
+      "outcome": "passed",
+      "duration_seconds": 1.005,
+      "start_time": "2026-08-01T23:36:24+05:30",
+      "end_time": "2026-08-01T23:36:25+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_session_recovery.py::TestRecoverSession::test_recover_without_old_driver",
+      "outcome": "passed",
+      "duration_seconds": 1.004,
+      "start_time": "2026-08-01T23:36:25+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResetToCleanState::test_no_driver_returns_safely",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResetToCleanState::test_calls_all_cleanup_methods",
+      "outcome": "passed",
+      "duration_seconds": 0.006,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestoreNetwork::test_airplane_mode_off_already",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestoreNetwork::test_airplane_mode_on_disables_it",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestoreNetwork::test_subprocess_exception_handled",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestorePortraitOrientation::test_already_portrait",
+      "outcome": "passed",
+      "duration_seconds": 0.0,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestorePortraitOrientation::test_landscape_restored_to_portrait",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRestorePortraitOrientation::test_exception_handled",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestBringAppToForeground::test_app_already_foreground",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestBringAppToForeground::test_different_package_brings_to_foreground",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestBringAppToForeground::test_foreground_falls_back_to_start_activity",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestCloseOpenMenu::test_menu_closed_already",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestCloseOpenMenu::test_menu_open_closes_it",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestCloseOpenMenu::test_menu_open_closes_via_back_fallback",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestCloseSearchIfOpen::test_search_closed_already",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestCloseSearchIfOpen::test_search_open_closes_it",
+      "outcome": "passed",
+      "duration_seconds": 0.004,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestDismissErrorMessages::test_no_error_shown",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestDismissErrorMessages::test_error_shown_dismisses_it",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestDismissErrorMessages::test_error_on_login_screen_skips_dismiss",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResetAppState::test_menu_reset_success",
+      "outcome": "passed",
+      "duration_seconds": 0.005,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResetAppState::test_menu_fails_launches_app",
+      "outcome": "passed",
+      "duration_seconds": 0.006,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestIsLoginPage::test_login_page_detected",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestIsLoginPage::test_no_login_page",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestIsProductsPage::test_products_page_detected",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestIsProductsPage::test_no_products_page",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRelaunchApp::test_normal_case",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRelaunchApp::test_terminate_fails_still_activate_app",
+      "outcome": "passed",
+      "duration_seconds": 0.003,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRelaunchApp::test_activate_app_unavailable_falls_back_to_start_activity",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestRelaunchApp::test_relaunch_fails_logs_warning",
+      "outcome": "passed",
+      "duration_seconds": 0.002,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResolveAdbPath::test_uses_environment_manager",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResolveAdbPath::test_falls_back_when_environment_manager_fails",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    },
+    {
+      "nodeid": "tests/core/test_state_manager.py::TestResolveAdbPath::test_handles_import_error",
+      "outcome": "passed",
+      "duration_seconds": 0.001,
+      "start_time": "2026-08-01T23:36:26+05:30",
+      "end_time": "2026-08-01T23:36:26+05:30",
+      "screenshot": null,
+      "error": null
+    }
+  ]
+}
