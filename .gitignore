@@ -1,0 +1,74 @@
+# =============================================================================
+# Mobile Automation Framework - .gitignore
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Appium & Drivers
+drivers/
+*.apk
+*.ipa
+*.app
+
+# Reports
+reports/html/
+reports/allure/
+reports/screenshots/
+reports/*.html
+reports/*.json
+
+# Screenshots
+*.png
+*.jpg
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.cache
+
+# Allure
+allure-results/
+allure-report/
+
+# Docker
+docker-compose.override.yml
+
+# Config overrides
+config/environment/local.yaml

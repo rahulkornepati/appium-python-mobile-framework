@@ -1,0 +1,23 @@
+# =============================================================================
+# PRODUCTION Environment Configuration
+# =============================================================================
+# Overrides the base config.yaml for the PRODUCTION environment.
+
+appium:
+  url: "http://company-appium-hub.example.com:4723"
+
+device:
+  platform: "Android"
+  platform_version: "14.0"
+  device_name: "Google Pixel 8"
+  udid: "RF8N61YYY"
+  no_reset: true
+  full_reset: false
+
+app:
+  path: "apps/sauce-labs-demo-release.apk"
+
+execution:
+  parallel: true
+  max_workers: 5
+  retry_count: 3

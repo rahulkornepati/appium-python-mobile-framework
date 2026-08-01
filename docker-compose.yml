@@ -1,0 +1,129 @@
+# =============================================================================
+# Docker Compose - Mobile Automation Framework
+# =============================================================================
+# Defines services for running mobile tests in Docker containers.
+# Supports Appium server, Android emulator, and test execution services.
+
+version: "3.8"
+
+services:
+  # ===========================================================================
+  # Appium Server Service
+  # ===========================================================================
+  appium:
+    image: appium/appium:latest
+    container_name: appium-server
+    restart: unless-stopped
+    ports:
+      - "4723:4723"
+    environment:
+      - CONNECT_TO_GRID=true
+      - APPIUM_HOST=0.0.0.0
+      - APPIUM_PORT=4723
+    volumes:
+      - /dev/bus/usb:/dev/bus/usb
+    privileged: true
+    networks:
+      - mobile-test-net
+    command: appium --address 0.0.0.0 --port 4723 --relaxed-security --allow-cors
+
+  # ===========================================================================
+  # Android Emulator Service (for CI environments without real devices)
+  # ===========================================================================
+  emulator:
+    image: budtmo/docker-android-x86-12.0:latest
+    container_name: android-emulator
+    privileged: true
+    ports:
+      - "5554:5554"
+      - "5555:5555"
+      - "6080:6080"
+    environment:
+      - DEVICE=Samsung Galaxy S10
+      - CONNECT_TO_GRID=true
+      - APPIUM_HOST=appium
+      - APPIUM_PORT=4723
+      - EMULATOR_PORT=5554
+      - WEB_VNC=true
+    volumes:
+      - /dev/bus/usb:/dev/bus/usb
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    networks:
+      - mobile-test-net
+
+  # ===========================================================================
+  # Selenium Grid (optional, for scaling)
+  # ===========================================================================
+  selenium-grid:
+    image: selenium/grid:latest
+    container_name: selenium-grid
+    ports:
+      - "4442:4442"
+      - "4443:4443"
+      - "4444:4444"
+    networks:
+      - mobile-test-net
+
+  # ===========================================================================
+  # Test Execution Service
+  # ===========================================================================
+  test-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: test-runner
+    depends_on:
+      - appium
+      - emulator
+    environment:
+      - APPIUM_URL=http://appium:4723
+      - TEST_ENV=qa
+      - DEVICE_UDID=emulator-5554
+      - PLATFORM_VERSION=12.0
+    volumes:
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+      - ./apps:/app/apps
+      - ./allure-results:/app/reports/allure/results
+    networks:
+      - mobile-test-net
+    command: >
+      python -m pytest tests/
+        -m smoke
+        -v
+        --html=reports/html/report.html
+        --self-contained-html
+        --alluredir=reports/allure/results
+        --reruns 2
+        -n 2
+
+  # ===========================================================================
+  # Allure Report Service
+  # ===========================================================================
+  allure-report:
+    image: frankescobar/allure-docker-service:latest
+    container_name: allure-report
+    ports:
+      - "5050:5050"
+    environment:
+      - CHECK_RESULTS_EVERY_SECONDS=30
+      - KEEP_HISTORY=10
+    volumes:
+      - ./reports/allure/results:/app/allure-results
+      - ./reports/allure:/app/default-report
+    networks:
+      - mobile-test-net
+
+networks:
+  mobile-test-net:
+    driver: bridge
+
+# =============================================================================
+# Usage Instructions:
+# =============================================================================
+# Start all services: docker-compose up -d
+# Run tests only: docker-compose run test-runner
+# View Allure report: http://localhost:5050
+# View VNC (emulator): http://localhost:6080
+# Stop services: docker-compose down
+# Run specific markers: docker-compose run test-runner python -m pytest tests/ -m "regression"

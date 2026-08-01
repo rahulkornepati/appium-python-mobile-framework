@@ -1,0 +1,32 @@
+# =============================================================================
+# Checkout Test Data
+# =============================================================================
+# Contains shipping and payment information for checkout validation.
+
+checkout_info:
+  valid:
+    - first_name: "John"
+      last_name: "Doe"
+      zip_code: "12345"
+      description: "Standard valid checkout info"
+
+    - first_name: "Jane"
+      last_name: "Smith"
+      zip_code: "98765"
+      description: "Another valid checkout info"
+
+  invalid:
+    - first_name: ""
+      last_name: "Doe"
+      zip_code: "12345"
+      expected_error: "First Name is required"
+
+    - first_name: "John"
+      last_name: ""
+      zip_code: "12345"
+      expected_error: "Last Name is required"
+
+    - first_name: "John"
+      last_name: "Doe"
+      zip_code: ""
+      expected_error: "Postal Code is required"

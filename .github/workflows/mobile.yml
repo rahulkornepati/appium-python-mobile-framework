@@ -1,0 +1,254 @@
+# =============================================================================
+# GitHub Actions Workflow - Mobile Automation Tests
+# =============================================================================
+# Runs mobile tests on push/PR to main branches.
+# Supports parallel execution, reporting, and artifact archiving.
+
+name: Mobile Automation Tests
+
+on:
+  push:
+    branches: [main, develop]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - ".gitignore"
+
+  pull_request:
+    branches: [main, develop]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+
+  workflow_dispatch:
+    inputs:
+      test_env:
+        description: "Test Environment"
+        required: true
+        default: "qa"
+        type: choice
+        options:
+          - dev
+          - qa
+          - uat
+      test_suite:
+        description: "Test Suite Marker"
+        required: true
+        default: "smoke"
+        type: choice
+        options:
+          - smoke
+          - sanity
+          - regression
+          - all
+      parallel_workers:
+        description: "Parallel Workers"
+        required: true
+        default: "2"
+        type: number
+
+  schedule:
+    - cron: "0 6 * * 1-5"  # Run weekdays at 6 AM UTC
+
+jobs:
+  # ===========================================================================
+  # Code Quality Check
+  # ===========================================================================
+  lint:
+    name: Lint and Style Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install flake8 black mypy
+          pip install -r MobileAutomationFramework/requirements.txt
+
+      - name: Check Python style with flake8
+        run: |
+          flake8 MobileAutomationFramework/ --count --max-complexity=10 --max-line-length=100 --statistics
+        continue-on-error: true
+
+      - name: Check formatting with black
+        run: |
+          black --check MobileAutomationFramework/ --diff
+        continue-on-error: true
+
+  # ===========================================================================
+  # Test Execution
+  # ===========================================================================
+  test:
+    name: Run ${{ github.event.inputs.test_suite || 'smoke' }} Tests
+    runs-on: ubuntu-latest
+    needs: lint
+    strategy:
+      fail-fast: false
+      matrix:
+        device:
+          - api-level: 31
+            target: google_apis
+            arch: x86_64
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget unzip xvfb libxi6 libgconf-2-4
+          sudo apt-get clean
+
+      - name: Install Android SDK
+        run: |
+          sudo mkdir -p /opt/android-sdk
+          wget -q https://dl.google.com/android/repository/commandlinetools-linux-9477386_latest.zip -O /tmp/cmdline-tools.zip
+          sudo unzip -q /tmp/cmdline-tools.zip -d /opt/android-sdk/
+          sudo mv /opt/android-sdk/cmdline-tools /opt/android-sdk/latest
+          sudo mkdir -p /opt/android-sdk/cmdline-tools
+          sudo mv /opt/android-sdk/latest /opt/android-sdk/cmdline-tools/
+          echo "ANDROID_SDK_ROOT=/opt/android-sdk" >> $GITHUB_ENV
+          echo "/opt/android-sdk/cmdline-tools/latest/bin" >> $GITHUB_PATH
+          echo "/opt/android-sdk/platform-tools" >> $GITHUB_PATH
+          yes | sudo /opt/android-sdk/cmdline-tools/latest/bin/sdkmanager --licenses || true
+          sudo /opt/android-sdk/cmdline-tools/latest/bin/sdkmanager "platform-tools" "platforms;android-${{ matrix.device.api-level }}" "system-images;android-${{ matrix.device.api-level }};${{ matrix.device.target }};${{ matrix.device.arch }}" --sdk_root=/opt/android-sdk
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - name: Install Appium
+        run: |
+          npm install -g appium
+          appium driver install uiautomator2
+          appium --version
+
+      - name: Create AVD and start emulator
+        run: |
+          echo "no" | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/avdmanager create avd \
+            -n test_device \
+            -k "system-images;android-${{ matrix.device.api-level }};${{ matrix.device.target }};${{ matrix.device.arch }}" \
+            -d pixel_6 \
+            --force
+          $ANDROID_SDK_ROOT/emulator/emulator -avd test_device -no-window -no-audio -no-boot-anim -accel on &
+          # Wait for boot
+          adb wait-for-device
+          adb shell settings put global window_animation_scale 0.0
+          adb shell settings put global transition_animation_scale 0.0
+          adb shell settings put global animator_duration_scale 0.0
+          echo "AVD_READY=true" >> $GITHUB_ENV
+
+      - name: Start Appium Server
+        run: |
+          appium --address 0.0.0.0 --port 4723 --relaxed-security --log appium.log &
+          sleep 5
+          echo "APPIUM_READY=true" >> $GITHUB_ENV
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r MobileAutomationFramework/requirements.txt
+
+      - name: Download Sauce Labs Demo APK
+        run: |
+          mkdir -p MobileAutomationFramework/apps
+          # Download the APK (replace URL with actual APK location)
+          # wget -q -O MobileAutomationFramework/apps/sauce-labs-demo.apk <APK_URL>
+          echo "Place APK in apps/sauce-labs-demo.apk"
+
+      - name: Install APK on Emulator
+        run: |
+          if [ -f MobileAutomationFramework/apps/sauce-labs-demo.apk ]; then
+            adb install -r -d MobileAutomationFramework/apps/sauce-labs-demo.apk
+          fi
+
+      - name: Run Tests
+        id: run_tests
+        working-directory: MobileAutomationFramework
+        run: |
+          # Determine test marker
+          TEST_MARKER="${{ github.event.inputs.test_suite || 'smoke' }}"
+          if [ "$TEST_MARKER" = "all" ]; then
+            MARKER_ARG=""
+          else
+            MARKER_ARG="-m $TEST_MARKER"
+          fi
+
+          PARALLEL="${{ github.event.inputs.parallel_workers || '2' }}"
+
+          export TEST_ENV="${{ github.event.inputs.test_env || 'qa' }}"
+          export APPIUM_URL="http://localhost:4723"
+
+          python -m pytest tests/ \
+            $MARKER_ARG \
+            -n $PARALLEL \
+            -v \
+            --html=reports/html/report.html \
+            --self-contained-html \
+            --alluredir=reports/allure/results \
+            --reruns 2 \
+            --tb=long
+
+      - name: Generate Allure Report
+        if: always()
+        working-directory: MobileAutomationFramework
+        run: |
+          pip install allure-pytest
+          allure generate reports/allure/results -o reports/allure/report --clean || true
+
+      - name: Upload Test Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: |
+            MobileAutomationFramework/reports/
+            MobileAutomationFramework/logs/
+          retention-days: 30
+
+      - name: Upload Allure Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: MobileAutomationFramework/reports/allure/results
+          retention-days: 30
+
+      - name: Publish Test Summary
+        if: always()
+        run: |
+          echo "## Test Execution Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- **Environment**: ${{ github.event.inputs.test_env || 'qa' }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Suite**: ${{ github.event.inputs.test_suite || 'smoke' }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Device**: API ${{ matrix.device.api-level }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Status**: ${{ job.status }}" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "See artifacts for detailed HTML and Allure reports." >> $GITHUB_STEP_SUMMARY
+
+      - name: Cleanup
+        if: always()
+        run: |
+          # Stop Appium
+          pkill -f appium || true
+          # Kill emulator
+          adb emu kill || true

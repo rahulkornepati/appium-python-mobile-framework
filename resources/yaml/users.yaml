@@ -1,0 +1,52 @@
+# =============================================================================
+# User Test Data
+# =============================================================================
+# Contains all user credentials for testing different scenarios.
+
+users:
+  - username: "standard_user"
+    password: "secret_sauce"
+    type: "standard"
+    description: "Standard user with full access"
+
+  - username: "locked_out_user"
+    password: "secret_sauce"
+    type: "locked"
+    description: "User who is locked out"
+
+  - username: "problem_user"
+    password: "secret_sauce"
+    type: "problem"
+    description: "User with problem behavior"
+
+  - username: "performance_glitch_user"
+    password: "secret_sauce"
+    type: "performance"
+    description: "User with performance issues"
+
+  - username: "error_user"
+    password: "secret_sauce"
+    type: "error"
+    description: "User that triggers error scenarios"
+
+  - username: "visual_user"
+    password: "secret_sauce"
+    type: "visual"
+    description: "User for visual testing"
+
+invalid_users:
+  - username: "invalid_user"
+    password: "wrong_password"
+    expected_error: "Username and password do not match any user in this service."
+
+  - username: ""
+    password: "secret_sauce"
+    expected_error: "Username is required"
+
+  - username: "standard_user"
+    password: ""
+    expected_error: "Password is required"
+
+  - username: ""
+    password: ""
+    expected_error: "Username is required"

@@ -1,0 +1,33 @@
+# =============================================================================
+# QA Environment Configuration
+# =============================================================================
+# Overrides the base config.yaml for the QA environment.
+
+appium:
+  url: "http://localhost:4723"
+
+device:
+  platform: "Android"
+  platform_version: "12"
+  device_name: "Realme RMX2151"
+  udid: "FQG6TGC6Z54P8PHE"
+  # no_reset MUST be true on Realme/Oppo (ColorOS): no_reset=false makes
+  # the uiautomator2 driver run `adb shell pm clear <pkg>` at session start,
+  # which ColorOS blocks with SecurityException (CLEAR_APP_USER_DATA).
+  # Tests handle the resumed logged-in state via LoginPage.login() being
+  # idempotent (skips when already logged in) and TestStateManager restoring
+  # a clean baseline after every test.
+  no_reset: true
+  full_reset: false
+  auto_discovery: true
+  # Device discovery retry tuning
+  discovery_retries: 5
+  discovery_interval: 2.0
+
+app:
+  path: "apps/sauce-labs-demo.apk"
+
+execution:
+  parallel: true
+  max_workers: 2
+  retry_count: 2

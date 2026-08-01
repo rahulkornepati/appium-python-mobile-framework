@@ -1,0 +1,57 @@
+# =============================================================================
+# Base Configuration - Mobile Automation Framework
+# =============================================================================
+# This is the base configuration file. Environment-specific overrides are
+# loaded from {env}.yaml files (e.g., dev.yaml, qa.yaml, uat.yaml).
+
+environment: "qa"
+
+appium:
+  url: "http://localhost:4723"
+  wait_timeout: 30
+  poll_frequency: 0.5
+  command_timeout: 60
+
+app:
+  path: "apps/sauce-labs-demo.apk"
+  package: "com.swaglabsmobileapp"
+  activity: ".MainActivity"
+  name: "Sauce Labs Demo"
+
+device:
+  platform: "Android"
+  platform_version: "12.0"
+  device_name: "emulator-5554"
+  udid: ""
+  orientation: "PORTRAIT"
+  # no_reset must be true: with no_reset=false the uiautomator2 driver
+  # runs `adb shell pm clear <pkg>` on session start, which Realme/Oppo
+  # ColorOS rejects with SecurityException (CLEAR_APP_USER_DATA).
+  # full_reset must be false: full_reset=true forces uninstall+reinstall
+  # of the APK on EVERY session (the original 90s install timeout cause).
+  no_reset: true
+  full_reset: false
+  automation_name: "UiAutomator2"
+
+execution:
+  parallel: false
+  max_workers: 2
+  retry_count: 2
+  rerun_delay: 1
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+  file: "logs/execution.log"
+
+screenshots:
+  enabled: true
+  path: "reports/screenshots/"
+  format: "png"
+
+reporting:
+  html_report: true
+  html_report_path: "reports/html/"
+  allure_report: true
+  allure_report_path: "reports/allure/"
+  allure_results_path: "reports/allure/results/"

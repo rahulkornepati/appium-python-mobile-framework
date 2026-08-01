@@ -1,0 +1,70 @@
+{
+  "test_data": {
+    "login": {
+      "standard_user": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+      },
+      "locked_out_user": {
+        "username": "locked_out_user",
+        "password": "secret_sauce"
+      },
+      "invalid_user": {
+        "username": "invalid_user",
+        "password": "wrong_password",
+        "expected_error": "Username and password do not match any user in this service."
+      },
+      "empty_username": {
+        "username": "",
+        "password": "secret_sauce",
+        "expected_error": "Username is required"
+      },
+      "empty_password": {
+        "username": "standard_user",
+        "password": "",
+        "expected_error": "Password is required"
+      }
+    },
+    "products": {
+      "backpack": {
+        "name": "Sauce Labs Backpack",
+        "price": "$29.99"
+      },
+      "bike_light": {
+        "name": "Sauce Labs Bike Light",
+        "price": "$9.99"
+      },
+      "bolt_tshirt": {
+        "name": "Sauce Labs Bolt T-Shirt",
+        "price": "$15.99"
+      }
+    },
+    "checkout": {
+      "valid": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "zip_code": "12345"
+      },
+      "invalid": {
+        "missing_first_name": {
+          "first_name": "",
+          "last_name": "Doe",
+          "zip_code": "12345",
+          "expected_error": "First Name is required"
+        },
+        "missing_last_name": {
+          "first_name": "John",
+          "last_name": "",
+          "zip_code": "12345",
+          "expected_error": "Last Name is required"
+        },
+        "missing_zip": {
+          "first_name": "John",
+          "last_name": "Doe",
+          "zip_code": "",
+          "expected_error": "Postal Code is required"
+        }
+      }
+    }
+  }
+}

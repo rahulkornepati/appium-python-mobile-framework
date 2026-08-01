@@ -1,0 +1,30 @@
+# =============================================================================
+# DEV Environment Configuration
+# =============================================================================
+# Overrides the base config.yaml for the development environment.
+
+device:
+  platform: "Android"
+  platform_version: "12"
+  device_name: "Realme RMX2151"
+  udid: "FQG6TGC6Z54P8PHE"
+  no_reset: true
+  full_reset: false
+  automation_name: "UiAutomator2"
+  auto_discovery: true
+
+app:
+  path: "apps/sauce-labs-demo.apk"
+  package: "com.swaglabsmobileapp"
+  activity: ".MainActivity"
+
+execution:
+  parallel: false
+  retry_count: 1
+  max_workers: 1
+
+appium:
+  url: "http://localhost:4723"
+  wait_timeout: 30
+  command_timeout: 60
+  adb_exec_timeout: 60000

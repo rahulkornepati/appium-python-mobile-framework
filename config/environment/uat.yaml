@@ -1,0 +1,23 @@
+# =============================================================================
+# UAT Environment Configuration
+# =============================================================================
+# Overrides the base config.yaml for the UAT environment.
+
+appium:
+  url: "http://company-uat-hub.example.com:4723"
+
+device:
+  platform: "Android"
+  platform_version: "13.0"
+  device_name: "Samsung Galaxy S23"
+  udid: "RF8N60XXX"
+  no_reset: true
+  full_reset: false
+
+app:
+  path: "apps/sauce-labs-demo-uat.apk"
+
+execution:
+  parallel: true
+  max_workers: 4
+  retry_count: 2
